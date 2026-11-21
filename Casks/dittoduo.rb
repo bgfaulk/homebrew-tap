@@ -21,6 +21,8 @@ cask "dittoduo" do
 
   zap trash: [
     "~/Library/Application Support/DittoDuo",
+    "~/Library/Caches/com.501coding.dittoduo",
+    "~/Library/HTTPStorages/com.501coding.dittoduo",
     "~/Library/Preferences/com.501coding.dittoduo.plist",
     "~/Library/Saved Application State/com.501coding.dittoduo.savedState",
   ]
