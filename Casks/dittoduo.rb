@@ -1,6 +1,6 @@
 cask "dittoduo" do
-  version "1.6.2"
-  sha256 "b09cec92819097b9b46c33a1fcc183468bb0b54e85792e0bb7318ebcf5031959"
+  version "1.7.0"
+  sha256 "6d23d526f119417e899fc50d0ee1f8cdd6d4b1c56dbcca4cd7c9093b2486c4a7"
 
   url "https://github.com/bgfaulk/dittoduo-releases/releases/download/v#{version}/DittoDuo-#{version}.dmg"
   name "DittoDuo"
